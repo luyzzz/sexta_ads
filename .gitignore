@@ -1,0 +1,29 @@
+# Node
+frontend/node_modules/
+frontend/build/
+frontend/.cache/
+frontend/.eslintcache
+
+# Go
+bin/
+*.exe
+*.test
+*.out
+
+# OS/Editors
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Env and secrets
+.env
+**/.env
+frontend/.env
+
+# Uploads and generated files
+uploads/
+coverage/
+
+# Logs
+*.log
+logs/
